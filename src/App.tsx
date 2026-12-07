@@ -387,7 +387,7 @@ export function App() {
                     }}
                   >
                     <img
-                      src="/couple.jpg"
+                      src="/couple.png"
                       alt="Cartoon illustration of Muslim groom with smart glasses and bride in white and gold wedding attire"
                       style={{
                         display: "block",
@@ -415,7 +415,7 @@ export function App() {
                     color: "#9A721E",
                   }}
                 >
-                  Walima
+                  Valima
                 </span>
               </div>
             </WaterDropStep>

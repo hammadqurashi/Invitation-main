@@ -347,7 +347,7 @@ export const ScratchDateCard: React.FC<ScratchDateCardProps> = ({
               <span
                 style={{ display: "inline-flex", alignItems: "center", gap: 4 }}
               >
-                <Clock size={12} color="#B88A2C" /> Walima: 9:00 PM
+                <Clock size={12} color="#B88A2C" /> Valima: 9:00 PM
               </span>
             </div>
           </div>
